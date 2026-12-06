@@ -12,7 +12,7 @@ What I appreciate most about the field is its diversity. There are numerous disc
 
 ---
 
-## My CTF Experience — NCL Fall 2026
+## My CTF Experience - NCL Fall 2026
 
 I competed in the **National Cyber League (NCL) Fall 2026** Individual and Team Games in the **Experienced Student Bracket**, against a national field of **6,530 players from 427 colleges and 180 high schools**.
 
