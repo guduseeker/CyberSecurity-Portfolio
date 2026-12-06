@@ -31,7 +31,7 @@ The gamified approach made exploring different technical disciplines engaging an
 
 ## Highlights
 
-### Team Game — "SANS.edu 007" (Experienced Student Bracket)
+### Team Game - "SANS.edu 007" (Experienced Student Bracket)
 
 | Metric                | Result                | National Average |
 | --------------------- | --------------------- | ---------------- |
